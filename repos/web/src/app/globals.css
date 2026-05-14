@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "@catppuccin/tailwindcss/mocha.css";
+
+body {
+  font-family: var(--font-pls);
+}
